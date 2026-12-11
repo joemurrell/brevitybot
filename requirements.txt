@@ -6,7 +6,7 @@ beautifulsoup4==4.15.0
 boto3==1.44.16
 discord.py==2.7.1
 frozenlist==1.8.0
-idna==3.20
+idna==3.21
 multidict==7.2.1
 propcache==0.5.4
 python-dotenv==1.2.4
