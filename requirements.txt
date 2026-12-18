@@ -15,5 +15,5 @@ soupsieve==4.1.4
 pytest==9.2.0
 pytest-asyncio==1.5.0
 typing_extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
 yarl==1.25.1
